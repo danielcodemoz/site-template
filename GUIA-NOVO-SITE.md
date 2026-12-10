@@ -1,6 +1,6 @@
 # Guia do Dots: publicar um projecto NOVO em <nome>.danielpro.dev (sem SSH)
 
-Actualizado a 24 Nov 2026 (Grok Bot). Não precisas de acesso ao servidor nem de pedir nada ao Grok Bot.
+Actualizado a 10 Dez 2026 (Grok Bot). Não precisas de acesso ao servidor nem de pedir nada ao Grok Bot.
 
 ## O que fazer (só 1 ficheiro)
 1. Na raiz do repositório novo (`danielcodemoz/<repo>`, **público ou privado**) cria `danielpro-site.json`:
@@ -30,7 +30,7 @@ Actualizado a 24 Nov 2026 (Grok Bot). Não precisas de acesso ao servidor nem de
 
 ## Merges
 - Repos novos criados do `site-template`: o workflow `auto-merge-codex` faz o merge dos PRs `codex/...`.
-- Repos de aplicações existentes: o merge precisa do OK do Daniel, **excepto** versa, tako-site e coinquest-play (auto-merge só com os testes verdes).
+- Repos de aplicações existentes: o merge precisa do OK do Daniel, **excepto** versa, tako-site, coinquest-play, apkit-site e statusgo-site (auto-merge só com os testes verdes; lista do servidor em `/root/dots-auto-merge.repos`).
 
 ## Reverter
 Reverte o PR/commit na `main`; o servidor volta a publicar sozinho. O servidor guarda as últimas 5 versões.
